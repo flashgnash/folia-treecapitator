@@ -1,0 +1,13 @@
+name = "ViaVersion"
+filename = "ViaVersion-5.10.0-mc26.2-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P1OZGk5p/versions/SP05kgQp/ViaVersion-5.10.0-mc26.2-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "b32b0dd08696a2bc4a0594c9180420aee847b9f68ae61a050b0a3067e5e60a3c865119af930f04e6ea7d937369e9114ed02fd04a592243f79f4b76f18f1f6d65"
+
+[update]
+[update.modrinth]
+mod-id = "P1OZGk5p"
+version = "SP05kgQp"
