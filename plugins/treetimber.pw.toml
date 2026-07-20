@@ -1,0 +1,13 @@
+name = "TreeTimber"
+filename = "timber-1.8.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/52W2RPUh/versions/Bc7hzkik/timber-1.8.4.jar"
+hash-format = "sha512"
+hash = "4daf352f3687de25afe4fd77b7d779ece2e2f610c734df17f612872a580f36936d9831e35b568d15b646c85722c5abae6e20d2ecb11b2f4d18b77bb74d729ca4"
+
+[update]
+[update.modrinth]
+mod-id = "52W2RPUh"
+version = "Bc7hzkik"

@@ -1,0 +1,10 @@
+hash-format = "sha256"
+
+[[files]]
+file = "plugins/treetimber.pw.toml"
+hash = "c384343ebf125656bfdf5d08a2ae889a4678800ed379756d309f63923365a3dc"
+metafile = true
+
+[[files]]
+file = "server.properties"
+hash = "ce5e46eb6ff1a3355c8b4e2611930610eac386e8ea988a69d4ad3541f04ee91d"
