@@ -1,0 +1,13 @@
+name = "WorldGuard"
+filename = "worldguard-bukkit-7.0.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DKY9btbd/versions/btHBavWa/worldguard-bukkit-7.0.18.jar"
+hash-format = "sha512"
+hash = "9404a0eacebc5c85bdcf4a7d343330b4894dcd87246548adca75c43dbf2a3c0539f75bb15665cdd04d7f980e8d0d2a95d79e96861ba74fcd5636d685496f47f2"
+
+[update]
+[update.modrinth]
+mod-id = "DKY9btbd"
+version = "btHBavWa"

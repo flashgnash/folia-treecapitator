@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "plugins/griefprevention3d.pw.toml"
+hash = "cbb4d5923b8a91b83b0b1fcef05efa6589dd8e77d715cf6eba786dfe4244795a"
+metafile = true
+
+[[files]]
 file = "plugins/treetimber.pw.toml"
 hash = "c384343ebf125656bfdf5d08a2ae889a4678800ed379756d309f63923365a3dc"
 metafile = true
@@ -8,6 +13,16 @@ metafile = true
 [[files]]
 file = "plugins/viaversion.pw.toml"
 hash = "de42d7c7518dd9c36bb8b72ff896f9043c87542ddf664fdde0fb981465e4b891"
+metafile = true
+
+[[files]]
+file = "plugins/worldedit.pw.toml"
+hash = "5692b8c03d2d5df97989b5f8432e05909954ba386582677b525749c2c54debb0"
+metafile = true
+
+[[files]]
+file = "plugins/worldguard.pw.toml"
+hash = "76c51fb535205e21a1120b5b432ca1a93636bf06815a768d02602adc79f86ecd"
 metafile = true
 
 [[files]]

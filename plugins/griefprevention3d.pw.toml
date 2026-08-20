@@ -1,0 +1,13 @@
+name = "GriefPrevention3D"
+filename = "GriefPrevention3D.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pqVXF7b5/versions/m8dBk4uK/GriefPrevention3D.jar"
+hash-format = "sha512"
+hash = "d0e74edcceb05e1b8bcdf703948b8cf7a958de730f3dfb8d30aeeb874556cd6b007cbebb165a7717dc665e4800f628f0e4f1e54c154d1ef04c3f1ef31901b74d"
+
+[update]
+[update.modrinth]
+mod-id = "pqVXF7b5"
+version = "m8dBk4uK"
