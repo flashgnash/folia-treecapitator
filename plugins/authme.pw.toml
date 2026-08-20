@@ -1,0 +1,13 @@
+name = "AuthMeReloaded"
+filename = "AuthMe-6.0.0-Folia.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/9js4IEHC/versions/S3BRo2Qh/AuthMe-6.0.0-Folia.jar"
+hash-format = "sha512"
+hash = "9095f99967b8273f00b46f650124d7f7f5dd656bbf6dd13386f0de425fd2b3aea3da6191fb634794a0036d8631932917c3b0ca76515220aa88fbdd4a77af19a0"
+
+[update]
+[update.modrinth]
+mod-id = "9js4IEHC"
+version = "S3BRo2Qh"

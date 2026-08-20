@@ -1,0 +1,13 @@
+name = "SkinsRestorer"
+filename = "SkinsRestorer.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/TsLS8Py5/versions/wXS6bHiC/SkinsRestorer.jar"
+hash-format = "sha512"
+hash = "7819f6b1e8f8ddb2e86d3d3e54352dd040f381e9a094f8a9c80c7d3273ffd7b1cef6eca7369dcee4b0f5290e7837ef51cee1baeca906b3784f30d7ba2f58b7b4"
+
+[update]
+[update.modrinth]
+mod-id = "TsLS8Py5"
+version = "wXS6bHiC"
