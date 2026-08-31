@@ -11,6 +11,11 @@ hash = "cbb4d5923b8a91b83b0b1fcef05efa6589dd8e77d715cf6eba786dfe4244795a"
 metafile = true
 
 [[files]]
+file = "plugins/packetevents.pw.toml"
+hash = "a37d1b9044c83678d8347f9c559ec2208af13bc2dfef334c82e277ffea3e19c2"
+metafile = true
+
+[[files]]
 file = "plugins/skinsrestorer.pw.toml"
 hash = "35167ee003b8c6e4bad9b360552475ebf750698a1ddc6ec17996b104a8892755"
 metafile = true
